@@ -1,0 +1,14 @@
+{
+  "name": "kahootetec",
+  "version": "1.0.0",
+  "description": "manual de usuario: \r Cómo entrar desde el navegador\r Conectate a la red local de la ETEC (Wi-Fi o red cableada del aula).",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
