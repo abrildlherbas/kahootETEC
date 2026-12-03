@@ -317,3 +317,40 @@ FAM | META SEQ | SST SEQ         | RANGE
     |          | 00000120 00000127 00000136 00000145 00000154 00000163 00000170 META DELETED
     |          | 00000086 00000094 00000138 00000146 00000155 00000162 00000171 META DELETED
     |          | 00000093 00000107 00000115 00000147 00000153 00000161 00000169 META DELETED
+Time 2026-12-03T02:26:37.5566541Z
+Commit 00000185 2635 keys in 33ms 809µs 300ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000183 | 00000182 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  2 | 00000184 | 00000180 SST    |  [=================================================================================================] | 034250a041ec576e-ffc7c8c1d7fa7773 (0 MiB, fresh, 227956 bytes, 42 entries, 0 tombstones)
+  1 | 00000185 | 00000181 SST    | [==================================================================================================] | 0024c3e177c0eb1c-fffd3208e332fb9e (0 MiB, fresh, 608592 bytes, 2592 entries, 0 tombstones)
+Time 2026-12-03T02:36:57.1706415Z
+Commit 00000191 2642 keys in 53ms 578µs
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000189 | 00000188 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  2 | 00000190 | 00000186 SST    |    [===============================================================================================] | 090ba600c3820fc2-ffc7c8c1d7fa7773 (0 MiB, fresh, 121114 bytes, 16 entries, 0 tombstones)
+  1 | 00000191 | 00000187 SST    | [==================================================================================================] | 0024c3e177c0eb1c-fffd3208e332fb9e (0 MiB, fresh, 615568 bytes, 2625 entries, 0 tombstones)
+  0 | 00000193 | Compaction:
+  0 | 00000193 | MERGE (1 keys):
+  0 | 00000193 | 00000128 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000193 | 00000133 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000193 | 00000143 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000193 | 00000151 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000193 | 00000159 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000193 | 00000167 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000193 | 00000182 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000193 | 00000188 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000193 | 00000192 OUTPUT |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (compacted)
+Time 2026-12-03T02:36:57.2612292Z
+Commit 00000194 1 keys in 28ms 997µs 600ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000193 | 00000192 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, compacted, 38 bytes, 1 entries, 0 tombstones)
+  0 | 00000193 | 00000128 00000133 00000143 00000151 00000159 00000167 00000182 00000188 OBSOLETE SST
+    |          | 00000128 00000133 00000143 00000151 00000159 00000167 00000182 00000188 SST DELETED
+    |          | 00000129 00000134 00000144 00000152 00000160 00000168 00000183 00000189 META DELETED
+Time 2026-12-03T03:41:28.7190395Z
+Commit 00000202 2516 keys in 35ms 934µs 200ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000199 | 00000198 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  3 | 00000200 | 00000195 SST    |                  [======================================]                                            | 2d4a8b55388a2867-90cd06838f7edd06 (0 MiB, fresh, 57 bytes, 2 entries, 0 tombstones)
+  2 | 00000201 | 00000196 SST    |  [=================================================================================================] | 034250a041ec576e-ffc7c8c1d7fa7773 (0 MiB, fresh, 227967 bytes, 44 entries, 0 tombstones)
+  1 | 00000202 | 00000197 SST    | [==================================================================================================] | 0024c3e177c0eb1c-fffd3208e332fb9e (0 MiB, fresh, 637649 bytes, 2469 entries, 0 tombstones)
